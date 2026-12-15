@@ -1,6 +1,7 @@
 .idea
 .vscode
 .cursor
+AGENTS.md
 coverage
 dist
 node_modules
