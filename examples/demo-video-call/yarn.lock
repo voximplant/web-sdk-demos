@@ -1206,9 +1206,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@voximplant/spaceui@npm:2.68.3":
-  version: 2.68.3
-  resolution: "@voximplant/spaceui@npm:2.68.3"
+"@voximplant/spaceui@npm:2.68.4":
+  version: 2.68.4
+  resolution: "@voximplant/spaceui@npm:2.68.4"
   dependencies:
     "@types/luxon": "npm:1.27.1"
     deepmerge: "npm:4.2.2"
@@ -1219,7 +1219,14 @@ __metadata:
     v-calendar-ssr-mod: "npm:3.0.0-alpha.6-ssr"
     vue: "npm:3.2.22"
     yup: "npm:0.32.11"
-  checksum: 10c0/db26b7f07158de89d31603ccb682fc154dbfd0256f8809dc3e91a330fe4009ac1b7e79ab9a02aa77e6fad58bc86a2a72b48a7436778b3ab6c06e6f77b66615cc
+  checksum: 10c0/2890f5e37fccb9a2fd426a20ff8b47eba244ec1d1f7240a1ad3481417511376574abf621c87715392329f9e3a319168feeeec0850cb1e4883159078a69b5a5e0
+  languageName: node
+  linkType: hard
+
+"@voximplant/websdk@npm:5.5.0":
+  version: 5.5.0
+  resolution: "@voximplant/websdk@npm:5.5.0"
+  checksum: 10c0/5519813369b9e7f48640baa965fbc2c4ada31f4ce75f2b8c9f58eea1bdc24dbdc242668543fa65267ae7ac3696a4f141b37d9191c481e62639612348dfb1fb8c
   languageName: node
   linkType: hard
 
@@ -1991,7 +1998,8 @@ __metadata:
   dependencies:
     "@types/node": "npm:22.18.10"
     "@vitejs/plugin-vue": "npm:6.0.1"
-    "@voximplant/spaceui": "npm:2.68.3"
+    "@voximplant/spaceui": "npm:2.68.4"
+    "@voximplant/websdk": "npm:5.5.0"
     "@vue/eslint-config-prettier": "npm:10.2.0"
     "@vue/eslint-config-typescript": "npm:14.6.0"
     "@vue/tsconfig": "npm:0.8.1"

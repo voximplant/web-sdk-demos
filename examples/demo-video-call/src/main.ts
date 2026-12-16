@@ -1,8 +1,9 @@
+import '@/service/websdk';
+import '@/styles/root.css';
+import { SpaceUIPlugin } from '@voximplant/spaceui';
 import '@voximplant/spaceui/common/сommon.css';
 import '@voximplant/spaceui/dist/spaceui.css';
-import '@/styles/root.css';
 import { createApp } from 'vue';
-import { SpaceUIPlugin } from '@voximplant/spaceui';
 import App from './App.vue';
 import router from './router';
 

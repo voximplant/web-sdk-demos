@@ -22,7 +22,8 @@
     "format": "prettier --write src/"
   },
   "dependencies": {
-    "@voximplant/spaceui": "2.68.3",
+    "@voximplant/spaceui": "2.68.4",
+    "@voximplant/websdk": "5.5.0",
     "vue": "3.5.22",
     "vue-router": "4.5.1"
   },
