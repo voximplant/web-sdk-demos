@@ -1,11 +1,11 @@
 <template>
-  <ScreenLayout>
-    <Typography font-type="header" font-size="600">Sign in</Typography>
+  <ScreenLayout glows>
+    <SignInCard />
   </ScreenLayout>
 </template>
 
 <script setup lang="ts">
-import { Typography } from '@voximplant/spaceui';
+import { SignInCard } from '@/components';
 import { ScreenLayout } from '@/layouts';
 
 defineOptions({ name: 'SignInView' });
