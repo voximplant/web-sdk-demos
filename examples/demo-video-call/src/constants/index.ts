@@ -3,3 +3,9 @@ export const ROUTE_NAMES = {
   MAIN: 'main',
   CALL: 'call',
 } as const;
+
+export const STORAGE_KEYS = {
+  USERNAME: 'username',
+  NODE: 'node',
+  CALL_DESTINATION: 'call_destination',
+} as const;

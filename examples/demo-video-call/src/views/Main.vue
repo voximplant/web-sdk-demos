@@ -1,11 +1,11 @@
 <template>
-  <ScreenLayout>
-    <Typography font-type="header" font-size="600">Main</Typography>
+  <ScreenLayout glows>
+    <OutgoingCallCard />
   </ScreenLayout>
 </template>
 
 <script setup lang="ts">
-import { Typography } from '@voximplant/spaceui';
+import { OutgoingCallCard } from '@/components';
 import { ScreenLayout } from '@/layouts';
 
 defineOptions({ name: 'MainView' });
