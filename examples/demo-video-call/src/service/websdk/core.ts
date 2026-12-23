@@ -23,7 +23,7 @@ class CoreService {
     await core.client.disconnect();
   }
 
-  subscribe(listener: (state: ClientState) => void): UnwatchFunction {
+  private subscribe(listener: (state: ClientState) => void): UnwatchFunction {
     return core.client.state.watch(listener);
   }
 }

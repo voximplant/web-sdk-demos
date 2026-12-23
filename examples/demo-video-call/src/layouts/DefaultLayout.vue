@@ -21,6 +21,7 @@ defineOptions({ name: 'DefaultLayout' });
 .app-main {
   flex: 1;
   display: flex;
+  flex-direction: column;
   min-width: 0;
   min-height: 0;
   background-color: var(--sui-purple-900);

@@ -26,6 +26,6 @@ const usernameToShow = computed((): string => username.value.split('@')[0] ?? ''
   padding: 4px 4px 4px 12px;
   border-radius: var(--rounded-md);
   background-color: var(--sui-white);
-  box-shadow: var(--sui-shadow-02);
+  box-shadow: var(--sui-shadow-04);
 }
 </style>

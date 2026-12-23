@@ -1,6 +1,6 @@
 <template>
   <section class="screen">
-    <UIBackground :glows="glows" />
+    <UIBackground v-if="!plain" :glows="glows" />
     <div class="screen-content">
       <slot />
     </div>
@@ -10,14 +10,16 @@
 <script setup lang="ts">
 import { UIBackground } from '@/components/ui';
 
+defineOptions({ name: 'ScreenLayout' });
+
 interface Props {
   glows?: boolean;
+  plain?: boolean;
 }
-
-defineOptions({ name: 'ScreenLayout' });
 
 withDefaults(defineProps<Props>(), {
   glows: false,
+  plain: false,
 });
 </script>
 

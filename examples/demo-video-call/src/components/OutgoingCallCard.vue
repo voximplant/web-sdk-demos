@@ -1,21 +1,32 @@
 <template>
   <UICard class="outgoing-call-card">
     <Typography font-type="header" font-size="600">Call</Typography>
-    <form class="outgoing-call-form" @submit.prevent="startCall">
+    <form class="outgoing-call-form">
       <Input
         v-model="callDestination"
         :disabled="calling"
         label="Call destination"
-        placeholder="Call destination e.g. 15551234567 or username"
+        placeholder="15551234567 or username"
       />
+      <Button
+        mode="secondary"
+        width="fill-container"
+        type="button"
+        :disabled="!canCall || calling"
+        :loading="calling"
+        @click="startCall(false)"
+      >
+        Audio call
+      </Button>
       <Button
         mode="primary"
         width="fill-container"
-        type="submit"
+        type="button"
         :disabled="!canCall || calling"
         :loading="calling"
+        @click="startCall(true)"
       >
-        Call
+        Video call
       </Button>
     </form>
   </UICard>
