@@ -1,6 +1,7 @@
-import { createRouter, createWebHashHistory } from 'vue-router';
 import { ROUTE_NAMES } from '@/constants';
 import { coreService } from '@/service/websdk';
+import { currentCallId } from '@/store/call';
+import { createRouter, createWebHashHistory } from 'vue-router';
 
 const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -12,22 +13,16 @@ const router = createRouter({
       component: (): Promise<typeof import('../views/SignIn.vue')> => import('../views/SignIn.vue'),
     },
     {
-      path: '/',
-      component: (): Promise<typeof import('../layouts/AuthenticatedLayout.vue')> =>
-        import('../layouts/AuthenticatedLayout.vue'),
+      path: '/main',
+      name: ROUTE_NAMES.MAIN,
       meta: { requiresAuth: true },
-      children: [
-        {
-          path: 'main',
-          name: ROUTE_NAMES.MAIN,
-          component: (): Promise<typeof import('../views/Main.vue')> => import('../views/Main.vue'),
-        },
-        {
-          path: 'call',
-          name: ROUTE_NAMES.CALL,
-          component: (): Promise<typeof import('../views/Call.vue')> => import('../views/Call.vue'),
-        },
-      ],
+      component: (): Promise<typeof import('../views/Main.vue')> => import('../views/Main.vue'),
+    },
+    {
+      path: '/call',
+      name: ROUTE_NAMES.CALL,
+      meta: { requiresAuth: true },
+      component: (): Promise<typeof import('../views/Call.vue')> => import('../views/Call.vue'),
     },
   ],
 });
@@ -37,6 +32,10 @@ router.beforeEach((to) => {
 
   if (requiresAuth && !coreService.isAuthenticated.value) {
     return { name: ROUTE_NAMES.SIGNIN };
+  }
+
+  if (to.name === ROUTE_NAMES.CALL && !currentCallId.value) {
+    return { name: ROUTE_NAMES.MAIN };
   }
 
   return true;
